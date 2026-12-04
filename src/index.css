@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #17172b; background: #fff; font-synthesis: none; text-rendering: optimizeLegibility; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input { font: inherit; }
+::selection { background: #ded5ff; color: #30205f; }
+.hero-bg { background: radial-gradient(ellipse at 83% 45%, rgba(224,216,255,.55), transparent 42%), linear-gradient(110deg,#fff 50%,#fbfaff 100%); }
+.text-gradient { background: linear-gradient(100deg,#7658ed 5%,#a66be6 60%,#ed987f); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.eyebrow { display:flex; align-items:center; gap:.55rem; color:#7658ed; font-size:10px; font-weight:800; letter-spacing:.19em; }
+.section-title { font-family:'Manrope',sans-serif; font-size:clamp(2.1rem,4.2vw,3.15rem); line-height:1.12; font-weight:800; letter-spacing:-.055em; color:#17172b; }
+.footer-link { display:block; margin-top:14px; color:#a6a4ba; font-size:11px; transition:color .2s; }
+.footer-link:hover { color:white; }
+[hidden] { display:none !important; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none !important; animation:none !important; } }
